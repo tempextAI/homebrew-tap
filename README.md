@@ -1,6 +1,6 @@
 # Tempext AI Homebrew Tap
 
-Official Homebrew formulas for [Tempext AI](https://github.com/tempextAI) open-source releases.
+Homebrew formulas for [Tempext AI](https://github.com/tempextAI) open-source releases.
 
 ## Install WirePulse
 
@@ -20,4 +20,4 @@ brew install wirepulse
 
 | Formula | Version | License | Description |
 | --- | --- | --- | --- |
-| [`wirepulse`](https://github.com/tempextAI/wirepulse) | `1.0.0` | `Apache-2.0` | Terminal internet speed and connection quality instrument |
+| [`wirepulse`](https://github.com/tempextAI/wirepulse) | `1.0.0` | `Apache-2.0` | Terminal internet speed and connection quality tool |
