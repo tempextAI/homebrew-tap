@@ -3,8 +3,8 @@
 class GenesisWiretap < Formula
   desc "Local-first protocol analyzer for HTTP, HTTPS, WebSocket, and stdio"
   homepage "https://github.com/tempextAI/genesis-wiretap"
-  license "Apache-2.0"
   version "1.0.0"
+  license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
