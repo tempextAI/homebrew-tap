@@ -3,26 +3,26 @@
 class GenesisWiretap < Formula
   desc "Local-first protocol analyzer for HTTP, HTTPS, WebSocket, and stdio"
   homepage "https://github.com/tempextAI/genesis-wiretap"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tempextAI/genesis-wiretap/releases/download/v1.0.0/genesis-wiretap-v1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "422078fcea44a6bcee77a3298f1e99883eecd60b8af312997ea5c3e9b6a92a7a"
+      url "https://github.com/tempextAI/genesis-wiretap/releases/download/v1.1.0/genesis-wiretap-v1.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "934525ab08195517715187074f1400c20ce687db8dbf52f5a3bf816a41f244ac"
     else
-      url "https://github.com/tempextAI/genesis-wiretap/releases/download/v1.0.0/genesis-wiretap-v1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fc900c779221a7afa84dcdd27e17321155a0943ab50b37777a6ec6a5c4cd13fb"
+      url "https://github.com/tempextAI/genesis-wiretap/releases/download/v1.1.0/genesis-wiretap-v1.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "50eea5933b4d0c1e31950eadb6b285226507132767171550a229cdfce1ef30b3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tempextAI/genesis-wiretap/releases/download/v1.0.0/genesis-wiretap-v1.0.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7bf5595af7e30748df50bfae20f161d5bec208b34669077a605601abf3d2d713"
+      url "https://github.com/tempextAI/genesis-wiretap/releases/download/v1.1.0/genesis-wiretap-v1.1.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1688803bf6b6594e1a6f0e684ea1b3f090118c8ae1d12f32a4b99d3f7c6de783"
     else
-      url "https://github.com/tempextAI/genesis-wiretap/releases/download/v1.0.0/genesis-wiretap-v1.0.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "626e160db64a8b2f26e186f326492b641e8774e49efd974eafb5564dc8bfaa72"
+      url "https://github.com/tempextAI/genesis-wiretap/releases/download/v1.1.0/genesis-wiretap-v1.1.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "93418e2d1e9a090e7b549f30cfce7cc8fb89e5f45f10c0362ce9b6c6476ce0d0"
     end
   end
 
@@ -31,9 +31,9 @@ class GenesisWiretap < Formula
   end
 
   test do
-    assert_match "genesis-wiretap 1.0.0", shell_output("#{bin}/genesis-wiretap --version")
+    assert_match "genesis-wiretap 1.1.0", shell_output("#{bin}/genesis-wiretap --version")
     info = shell_output("#{bin}/genesis-wiretap version --format json")
-    assert_match '"version":"1.0.0"', info
+    assert_match '"version":"1.1.0"', info
     assert_match '"build":"release"', info
   end
 end
